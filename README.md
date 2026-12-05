@@ -4,7 +4,7 @@ Apps para o **sistema original de fábrica** dos portáteis Anbernic com chip H7
 (RG40XX H, RG40XX V, RG35XX Plus/H/SP, RG CubeXX…). Não é preciso trocar o sistema
 nem instalar nada: basta copiar uma pasta para o cartão.
 
-> **Beta.** Testado em um RG40XX H e um RG40XX V com o sistema original
+> **Beta.** Testado em um RG40XX H e um RG35XX Plus com o sistema original
 > (com e sem o Stock OS Modification). Relatos de outros modelos são bem-vindos
 > nas *Issues*.
 
