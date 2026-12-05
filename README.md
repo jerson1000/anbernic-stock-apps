@@ -57,7 +57,9 @@ e salve só a chave, em uma linha, no arquivo
 
 ## Instalação
 
-1. Baixe os ZIPs na página de **[Releases](../../releases)**.
+1. Baixe os ZIPs:
+   - **[Jogar-Junto-v3.zip](https://github.com/jerson1000/anbernic-stock-apps/raw/main/downloads/Jogar-Junto-v3.zip)**
+   - **[YouTube-TV-v2.zip](https://github.com/jerson1000/anbernic-stock-apps/raw/main/downloads/YouTube-TV-v2.zip)** (já inclui o yt-dlp)
 2. Extraia **no computador** (extrair direto no cartão pode falhar).
 3. Copie a pasta `APPS` para a pasta `Roms` do cartão, juntando com a que já existe.
 4. No console: **Central de Aplicações → APPS**.
@@ -77,7 +79,7 @@ Cada app grava um registro em `Roms/APPS/`:
 - YouTube-TV e partes da tela do Jogar Junto derivam do
   **Z3yt** (GPL-3.0).
 - Fonte [Inter](https://rsms.me/inter) e JetBrains Mono sob a SIL Open Font License.
-- [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense), incluído no ZIP de Releases.
+- [yt-dlp](https://github.com/yt-dlp/yt-dlp) (Unlicense), incluído no ZIP do YouTube-TV.
 - Feito por [jerson1000](https://github.com/jerson1000) com a ajuda do Claude (Anthropic).
 
 Este projeto não tem relação com a Anbernic, o Google ou o YouTube.
@@ -97,5 +99,5 @@ No custom firmware needed: just copy a folder to the SD card.
   favorites). Based on Z3yt. Requires your own free YouTube Data API v3 key in
   `Roms/APPS/YouTube-RG40-dados/Z3yt/youtube-api-v3.key`.
 
-Install: download the ZIPs from Releases, extract on a computer, copy `APPS`
+Install: download the ZIPs from the `downloads` folder, extract on a computer, copy `APPS`
 into `Roms` on the SD card. License: GPL-3.0.
