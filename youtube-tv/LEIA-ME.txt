@@ -1,0 +1,23 @@
+YouTube-TV - YouTube no estilo TV para o Anbernic (sistema original) - versão 2 (beta)
+
+INSTALAR
+1. Extraia este ZIP no computador.
+2. Copie a pasta APPS para a pasta Roms do cartão (junte com a que já existe).
+3. Crie uma chave gratuita da YouTube Data API v3 no Google Cloud Console e
+   salve só a chave, em uma linha, no arquivo:
+   Roms/APPS/YouTube-RG40-dados/Z3yt/youtube-api-v3.key
+Seus favoritos são mantidos ao atualizar.
+
+USAR
+Conecte o Wi-Fi e abra APPS > YouTube-TV.
+  Cima / Baixo      troca de prateleira
+  Esquerda/Direita  anda pelos vídeos
+  A assistir  X pesquisar  Y salvar/remover favorito  L1/R1 abas  B sair
+Durante o vídeo: B volta para a lista.
+
+PROBLEMAS
+Consulte Roms/APPS/YouTube-TV-log.txt.
+
+CRÉDITOS
+Baseado no Z3yt (GPL-3.0, ver LICENSE). yt-dlp (Unlicense). Fontes Inter e
+JetBrains Mono sob a SIL OFL.

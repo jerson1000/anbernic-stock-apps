@@ -1,0 +1,2 @@
+Coloque aqui o yt-dlp_linux_aarch64 (https://github.com/yt-dlp/yt-dlp/releases).
+O ZIP da página de Releases já vem com ele.

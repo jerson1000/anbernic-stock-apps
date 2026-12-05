@@ -1,0 +1,49 @@
+JOGAR JUNTO - multiplayer em rede local
+Anbernic RG40XX H com o sistema original de fábrica - versão 3 (beta)
+
+O QUE FAZ
+Dois consoles no mesmo Wi-Fi se encontram sozinhos. Um cria a sala escolhendo
+o jogo; o outro vê a sala na lista e entra com A. O app abre o RetroArch
+(netplay) ou o PPSSPP (ad hoc) já configurados para a rede local.
+
+INSTALAR (nos dois consoles)
+1. Extraia este ZIP no computador.
+2. Copie a pasta APPS para a pasta Roms do cartão (junte com a que já existe).
+3. O atalho fica em Roms/APPS/Jogar-Junto.sh.
+
+JOGAR (só UM console cria a sala)
+1. Ligue o Wi-Fi nos dois consoles, na mesma rede.
+2. Abra APPS > Jogar-Junto nos dois.
+3. No console 1: X (Criar sala) > escolha o sistema > escolha o jogo > A.
+   Espere aparecer "Aguardando pelo cliente" no jogo.
+4. No console 2: NÃO aperte X. A sala aparece em verde na lista.
+   Selecione e aperte A. O app confere se o jogo é igual e conecta.
+
+IMPORTANTE
+- Os dois consoles precisam ter o MESMO arquivo do jogo, com o mesmo nome,
+  na mesma pasta de sistema (por exemplo Roms/SFC).
+- Para sair do jogo, use o atalho normal do RetroArch/PPSSPP do seu console.
+  O app volta para a lista.
+- PSP: o app liga o modo ad hoc só durante a partida e depois devolve as
+  configurações originais do PPSSPP. Dentro do jogo, entre no modo multiplayer
+  ad hoc nos dois consoles.
+
+SISTEMAS
+Super Nintendo, Mega Drive, NES, Arcade (FBNeo, CPS1/2/3, Neo Geo, MAME 2003+),
+Master System, PC Engine, PlayStation (experimental) e PSP.
+
+REDE DIRETA (sem roteador)
+Para jogar onde não tem Wi-Fi (carro, viagem) ou quando o roteador bloqueia:
+1. Abra o Jogar Junto nos dois consoles e aperte Y (Rede direta).
+2. Em UM console, aperte A (Criar rede aqui).
+3. No outro, aperte X (Conectar na rede do outro).
+4. Aperte B para voltar à lista e crie/entre na sala como sempre.
+O Wi-Fi de casa continua ligado. Ao sair do Jogar Junto, a rede direta é
+desligada sozinha. Se um console não conseguir criar a rede, crie no outro.
+
+PROBLEMAS
+Se algo der errado, envie o arquivo Roms/APPS/Jogar-Junto-log.txt.
+
+CRÉDITOS
+Partes da tela adaptadas do Z3yt (GPL-3.0, ver LICENSE-GPL3.txt).
+Fonte Inter sob a licença SIL OFL (ver Inter-OFL.txt).

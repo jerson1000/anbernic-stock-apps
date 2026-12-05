@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+youtube-api-v3.key
+yt-dlp_linux_aarch64
+*-log.txt
+netplay-local.cfg
+ppsspp.ini.original
